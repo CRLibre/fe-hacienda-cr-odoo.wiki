@@ -1,1 +1,0 @@
-# Detalles sobre el modulo de Odoo

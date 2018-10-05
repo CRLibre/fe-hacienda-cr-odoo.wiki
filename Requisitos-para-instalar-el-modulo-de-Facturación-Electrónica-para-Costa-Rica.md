@@ -1,0 +1,2 @@
+# Se detallan los requisitos
+**El modulo conecta con una instancia del API de CRLibre por lo que debe de tener una instancia del API en su servidor, el modulo de facturación va a apuntar al la URL del servidor donde tiene hospedado el API.**
