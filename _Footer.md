@@ -1,0 +1,1 @@
+Este modulo requiere del uso del APi de CRLibre.org ubicado en https://github.com/CRLibre/API_Hacienda/
