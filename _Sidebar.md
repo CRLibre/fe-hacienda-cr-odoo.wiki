@@ -1,1 +1,1 @@
-### Si tiene alguna sugerencia favor crear el Issues, en caso de tener una mejora para el codigo, estos se reciben por medio de un Pull Requests.
+Si tiene alguna sugerencia favor crear el Issues, en caso de tener una mejora para el codigo, estos se reciben por medio de un Pull Requests.
