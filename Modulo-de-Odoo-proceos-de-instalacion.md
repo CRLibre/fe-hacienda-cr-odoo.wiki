@@ -1,0 +1,1 @@
+# Modulos de Odoo para facturacion Electronica Costa Rica
