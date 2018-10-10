@@ -2,37 +2,39 @@ Documento Original elaborado por: Jason Ulloa H jason.ulloa@techmicrocr.com
 
 
 1.	Una vez dentro de Odoo nos dirigimos al menú “setting”
- 
 
+![](https://crlibre.org/wp-content/uploads/2018/10/1.png)
 
 2.	El menú settings abre una ventana de configuración como se muestra a continuación
- 
+
+![](https://crlibre.org/wp-content/uploads/2018/10/2.png) 
 
 3.	En la Pantalla anterior nos movemos a la izquierda y damos clic en “ACTIVATE THE DEVELOPER MODE” y esperamos a que finalice
 
- 
+![](https://crlibre.org/wp-content/uploads/2018/10/2.png)
 
 4.	Cuando finaliza, veremos que nuestra URL cambia a modo debug
 
  
+![](https://crlibre.org/wp-content/uploads/2018/10/4.png)
 
 5.	El siguiente paso será realizar la instalación de los aplicativos base requeridos para instalar y utilizar la factura electrónica en este orden: “Invoice Managemenrt”, “Sales Management” y “Facturación Electrónica”
 
-
 6.	Para instalar el módulo de Invoice Management, nos vamos a APPS y damos clic en Invoicing Management
-
+![](https://crlibre.org/wp-content/uploads/2018/10/6.png)
  
 
 Al dar clic se abrirá una nueva ventana con la información del módulo que podemos revisar, una vez revisada, clic en install y esperamos a que finalice
- 
+
+ ![](https://crlibre.org/wp-content/uploads/2018/10/6 1.png)
 
 Durante el proceso veremos que el sistema esta realizando la instalación ya que aparece el símbolo de “Loading…”
 
- 
+ ![](https://crlibre.org/wp-content/uploads/2018/10/6 2.png) 
 
 Al finalizar nos aparecerá el nuevo menú
  
-
+ ![](https://crlibre.org/wp-content/uploads/2018/10/6 3.png)
 
 
 7.	El siguiente módulo a instalar será el de “Sales Management”, para lo cual vamos de nuevo a la opción de APPS y buscamos “Sales Management” y damos clic sobre el módulo
