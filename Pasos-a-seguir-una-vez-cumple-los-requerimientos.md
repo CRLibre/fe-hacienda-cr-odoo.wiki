@@ -1,27 +1,25 @@
 Documento Original elaborado por: Jason Ulloa H jason.ulloa@techmicrocr.com
 
 
-1.	Instalar Odoo 11 
-
-2.	Una vez dentro de Odoo nos dirigimos al menú “setting”
+1.	Una vez dentro de Odoo nos dirigimos al menú “setting”
  
 
 
-3.	El menú settings abre una ventana de configuración como se muestra a continuación
+2.	El menú settings abre una ventana de configuración como se muestra a continuación
  
 
-4.	En la Pantalla anterior nos movemos a la izquierda y damos clic en “ACTIVATE THE DEVELOPER MODE” y esperamos a que finalice
-
- 
-
-5.	Cuando finaliza, veremos que nuestra URL cambia a modo debug
+3.	En la Pantalla anterior nos movemos a la izquierda y damos clic en “ACTIVATE THE DEVELOPER MODE” y esperamos a que finalice
 
  
 
-6.	El siguiente paso será realizar la instalación de los aplicativos base requeridos para instalar y utilizar la factura electrónica en este orden: “Invoice Managemenrt”, “Sales Management” y “Facturación Electrónica”
+4.	Cuando finaliza, veremos que nuestra URL cambia a modo debug
+
+ 
+
+5.	El siguiente paso será realizar la instalación de los aplicativos base requeridos para instalar y utilizar la factura electrónica en este orden: “Invoice Managemenrt”, “Sales Management” y “Facturación Electrónica”
 
 
-7.	Para instalar el módulo de Invoice Management, nos vamos a APPS y damos clic en Invoicing Management
+6.	Para instalar el módulo de Invoice Management, nos vamos a APPS y damos clic en Invoicing Management
 
  
 
@@ -37,7 +35,7 @@ Al finalizar nos aparecerá el nuevo menú
 
 
 
-8.	El siguiente módulo a instalar será el de “Sales Management”, para lo cual vamos de nuevo a la opción de APPS y buscamos “Sales Management” y damos clic sobre el módulo
+7.	El siguiente módulo a instalar será el de “Sales Management”, para lo cual vamos de nuevo a la opción de APPS y buscamos “Sales Management” y damos clic sobre el módulo
 
  
 
@@ -52,7 +50,7 @@ Durante el proceso veremos que el sistema esta realizando la instalación ya que
 Al finalizar nos aparecerá el nuevo menú
  
 
-9.	Finalmente procedemos a instalar el módulo de facturación electrónica. Para lo cual nos dirigimos nuevamente a APPS y en el cuadro de búsqueda eleminamos el filtro APPS
+8.	Finalmente procedemos a instalar el módulo de facturación electrónica. Para lo cual nos dirigimos nuevamente a APPS y en el cuadro de búsqueda eleminamos el filtro APPS
 
  
 Una vez eliminado escribimos costa rica y le damos buscar
@@ -74,7 +72,7 @@ NOTA: Tomar en cuenta que el módulo debe instalar una cantidad importante de in
 
 Una vez finalizado, continuamos con el punto 10
 
-10.	Posterior a la instalación procedemos a realizar la configuración del módulo, tome en cuenta que este proceso es extenso. Para iniciar, el menú superior vamos a settings
+9.	Posterior a la instalación procedemos a realizar la configuración del módulo, tome en cuenta que este proceso es extenso. Para iniciar, el menú superior vamos a settings
  
 
 Esto nos desplegará un menú en la parte izquierda de la pantalla similar al siguiente
@@ -92,14 +90,14 @@ Esto nos desplegará un menú en la parte izquierda de la pantalla similar al si
 
 
 
-11.	En el menú anterior nos desplazamos hasta la parte inferior y buscamos “GENERAL SETTINGS TECHNICAL”  “AUTOMATION”  “SCHEDULED ACTIONS” y damos clic
+10.	En el menú anterior nos desplazamos hasta la parte inferior y buscamos “GENERAL SETTINGS TECHNICAL”  “AUTOMATION”  “SCHEDULED ACTIONS” y damos clic
 
  
 
-12.	Al dar clic en “SCHEDULED ACTIONS” nos abrirá una nueva ventana como la siguiente
+11.	Al dar clic en “SCHEDULED ACTIONS” nos abrirá una nueva ventana como la siguiente
  
 
-13.	Nuestra tarea será actualizar el tipo de cambio por lo que seleccionamos la tarea “CURRENCY CRC RATE UPDATE” y damos clic
+12.	Nuestra tarea será actualizar el tipo de cambio por lo que seleccionamos la tarea “CURRENCY CRC RATE UPDATE” y damos clic
 
  
 
@@ -108,7 +106,7 @@ Al hacer clic nos desplegara la ventana de configuración del ACTION
 
 Hacemos clic en la parte superior en la opción “RUN MANUALLY” y esperamos a que actualice
 
-14.	El próximo paso será realizar las configuraciones de la compañía. Damos clic en “SETTINS”  “COMPANIES”
+13.	El próximo paso será realizar las configuraciones de la compañía. Damos clic en “SETTINS”  “COMPANIES”
 
  
 
@@ -124,7 +122,7 @@ Es obligatorio completar todos los datos ya que estos serán utilizados para gen
 Una vez ingresados todos los datos, le damos save
 
 
-15.	El siguiente paso, será dar clic en la opción “Settings”  “Users”
+14.	El siguiente paso, será dar clic en la opción “Settings”  “Users”
  
 
 Esto nos abrirá la lista de usuarios
@@ -137,7 +135,7 @@ En esta ventana, nos desplazamos hacia abajo y marcamos la opción “SHOW FULL 
  
 Y damos clic en save
 
-16.	Ahora vamos a el menú “INVOICING”  “CONFIGURATION”  “SETTINGS”
+15.	Ahora vamos a el menú “INVOICING”  “CONFIGURATION”  “SETTINGS”
  
 
  
@@ -149,7 +147,7 @@ Seleccionamos en la ventana anterior la opción “INVOICING” y en la ventana 
  
 Clic en SAVE
 
-17.	En la misma ventana hacemos clic en el menú SALES
+16.	En la misma ventana hacemos clic en el menú SALES
  
 
 En la ventana que se despliega buscamos la opción “UNITS OF MEASURE” y la activamos
@@ -158,7 +156,7 @@ En la ventana que se despliega buscamos la opción “UNITS OF MEASURE” y la a
 Clic en SAVE
 
 
-18.	El siguiente paso es dar clic en el menú superior “INVOICING”
+17.	El siguiente paso es dar clic en el menú superior “INVOICING”
  
 
 En el menú derecho nos desplazamos hasta “ACCOUNTING”
@@ -176,7 +174,7 @@ En la ventana damos clic en la opción RATES y nos aparece lo siguiente
 En esta lista veríamos los tipos de cambio una vez que el cron lo actualice con los datos del BCCR
 
 
-19.	El siguiente paso será dar clic en el menú superior “INVOICING”
+18.	El siguiente paso será dar clic en el menú superior “INVOICING”
  
 
 En el menú izquierdo buscamos la opción “DASHBOARD SALES”  “MASTER DATA”  “CUSTOMERS” y damos clic
@@ -199,7 +197,7 @@ Damos clic en la pestaña “INVOICING” y colocamos el “Método de Pago”, 
 Una vez guardado, si nos desplazamos a la lista de clientes veremos algo así
  
 
-20.	Ahora, damos clic en el menú superior “INVOICING”
+19.	Ahora, damos clic en el menú superior “INVOICING”
  
 
 En el menú izquierdo buscamos la opción “DASHBOARD SALES”  “MASTER DATA”  “SELLABLE PRODUCTS” y damos clic
@@ -224,7 +222,7 @@ Si damos clic en la lista de Productos, ahora veremos algo asi
  
 
 
-21.	El próximo paso será configurar las secuencias para la factura electrónica. Para ello vamos al menú superior “INVOICING”
+20.	El próximo paso será configurar las secuencias para la factura electrónica. Para ello vamos al menú superior “INVOICING”
 
  
 
@@ -241,7 +239,7 @@ Y nos desplegará lo siguiente
 
  
 
-22.	Hacemos clic en “EDIT”
+21.	Hacemos clic en “EDIT”
  
 
 En la pantalla de EDIT nos desplazamos hasta la pestaña “JOURNAL ENTRIES” y damos clic en “Customer Invoices”
@@ -262,7 +260,7 @@ Quedaría de la siguiente forma
  
 
 Damos clic en SAVE
-23.	Para crear una factura de prueba en el menú superior “INVOICING”
+22.	Para crear una factura de prueba en el menú superior “INVOICING”
  
 
 Luego “DASHBOARD SALES”  “DOCUMENTS”  “CUSTOMER INVOICES”
