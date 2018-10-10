@@ -63,7 +63,7 @@ Al realizar la búsqueda nos aparecen los siguientes módulos
   <a href="https://ibb.co/cNq0Jp"><img src="https://preview.ibb.co/bTpGr9/1.jpg" alt="1" border="0"></a>
 
 Damos clic en la opción install del módulo “Facturación electrónica Costa Rica”, este modulo se encargara de instalar todos los demás
- ![](https://crlibre.org/wp-content/uploads/2018/10/8-4.png)
+<a href="https://ibb.co/bLBPdp"><img src="https://preview.ibb.co/joiFjU/2.jpg" alt="2" border="0"></a>
  
 
 Nuevamente nos aparece la ventana de “Loading” indicando que está ejecutando la instalación
