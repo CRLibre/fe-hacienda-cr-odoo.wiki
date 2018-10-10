@@ -60,7 +60,7 @@ Una vez eliminado escribimos costa rica y le damos buscar
 
 
 Al realizar la búsqueda nos aparecen los siguientes módulos
-  ![](https://crlibre.org/wp-content/uploads/2018/10/8-3.png)
+  ![](https://ibb.co/cNq0Jp)
 
 Damos clic en la opción install del módulo “Facturación electrónica Costa Rica”, este modulo se encargara de instalar todos los demás
  ![](https://crlibre.org/wp-content/uploads/2018/10/8-4.png)
