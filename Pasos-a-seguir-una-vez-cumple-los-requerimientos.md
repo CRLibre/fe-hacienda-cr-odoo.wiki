@@ -66,9 +66,7 @@ Damos clic en la opción install del módulo “Facturación electrónica Costa 
 <a href="https://ibb.co/bLBPdp"><img src="https://preview.ibb.co/joiFjU/2.jpg" alt="2" border="0"></a>
  
 
-Nuevamente nos aparece la ventana de “Loading” indicando que está ejecutando la instalación
-
-  ![](https://crlibre.org/wp-content/uploads/2018/10/8-5.png)
+**Nuevamente nos aparece la ventana de “Loading” indicando que está ejecutando la instalación**
 
 NOTA: Tomar en cuenta que el módulo debe instalar una cantidad importante de información y configuraciones para cumplir con lo establecido por el Ministerio de Hacienda por lo que su instalación puede demorarse bastante, sea paciente…
 
