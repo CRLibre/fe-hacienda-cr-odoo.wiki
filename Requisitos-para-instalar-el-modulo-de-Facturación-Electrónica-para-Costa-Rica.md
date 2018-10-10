@@ -8,6 +8,8 @@
 ## Ejecutar en la terminal
 * `npm install -g less`
 * Descargar los modulos [fe-hacienda-cr-odoo](https://github.com/CRLibre/fe-hacienda-cr-odoo) (Debe descargar branch 11)
+Estas carpetas que descarga las debe pegar en la carpeta de odoo (En Windows debe pegarlos en la siguiente ruta C:\Program Files (x86)\Odoo 11.0\server\odoo\addons)
+
 * Download and install https://wkhtmltopdf.org/downloads.html (64 bits)
 * Agregar a la variable de ambiente PATH: "C:\Program Files\wkhtmltopdf\bin"
 ## Ejecutar los siguientes comandos en la terminal
