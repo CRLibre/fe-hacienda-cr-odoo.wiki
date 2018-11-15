@@ -2,7 +2,7 @@ Para las instrucciones de instalacion, partiremos del hecho de que ya tiene inst
 
 En el [API de CRLibre](https://github.com/CRLibre/API_Hacienda/) también deben de tener ya creado un usuario y subir un certificado de producción o de sandbox.
 
-Si no sabe como crear los usuarios y subir los certificados, debe revisar el wiki del [API de CRLibre](https://github.com/CRLibre/API_Hacienda/) 
+Si no sabe como crear los usuarios y subir los certificados, debe revisar el wiki del [API de CRLibre](https://github.com/CRLibre/API_Hacienda/wiki) 
 
 Por esta razón en las siguientes paginas verán los pasos para realizar la instalación de los módulos y las configuraciones del los diferentes requisitos.
 
