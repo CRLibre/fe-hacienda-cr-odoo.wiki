@@ -11,4 +11,4 @@ Agradecimientos especiales a los muchachos del grupo de Telegram para Odoo quien
 
 ### Paginas del Wiki
 * [Requerimientos para configuración del modulo](https://github.com/CRLibre/fe-hacienda-cr-odoo/wiki/Requisitos-para-instalar-el-modulo-de-Facturaci%C3%B3n-Electr%C3%B3nica-para-Costa-Rica)
-* [Pasos a seguir despues de los requerimientos](https://github.com/CRLibre/fe-hacienda-cr-odoo/wiki/Pasos-a-seguir-una-vez-cumple-los-requerimientos)
+* [Pasos a seguir despues de los requerimientos para facturación electrónica](https://github.com/CRLibre/fe-hacienda-cr-odoo/wiki/Pasos-a-seguir-una-vez-cumple-los-requerimientos)
